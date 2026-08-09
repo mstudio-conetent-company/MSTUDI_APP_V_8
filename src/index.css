@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #b4e61d;
+  --color-accent-hover: #a2d60f;
+  --color-accent-dark: #8cc000;
+  --color-accent-light: #c5f242;
+  --color-lime-accent: #b4e61d;
+}
+
+@layer base {
+  body {
+    font-family: 'Google Sans Flex', 'Google Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-google-sans {
+  font-family: 'Google Sans Flex', 'Google Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.bg-accent-lime {
+  background-color: #b4e61d;
+}
+
+.text-accent-lime {
+  color: #b4e61d;
+}
+
+.border-accent-lime {
+  border-color: #b4e61d;
+}
+
